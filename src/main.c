@@ -10,7 +10,7 @@ int main () {
     
     int num;
 
-    printf("Dito isso entre com dois números: ");
+    printf("Dito isso entre com 1 ou outro número: ");
     int result = scanf("%d", &num);
     
     if(result == 1){
